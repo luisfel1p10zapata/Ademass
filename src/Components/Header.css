@@ -1,0 +1,70 @@
+.header{
+    background:white;
+    height:85px;
+    display:flex;
+    align-items:center;
+    box-shadow:0 2px 8px rgba(0,0,0,.08);
+}
+
+.header .container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo img{
+    width:180px;
+}
+
+nav{
+    display:flex;
+    align-items:center;
+    gap:30px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#555;
+    font-weight:500;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    padding: 12px 18px;
+    border-radius: 10px;
+    transition: .3s;
+}
+
+nav a.active {
+    color: #35B6E6;
+    font-weight: bold;
+}
+
+.btn-campus {
+    background: #35B6E6;
+    color: white;
+}
+
+.btn-campus.active {
+    background: #1e9dd1;
+}
+
+.btn-campus{
+    border:none;
+    background:#2aaed8;
+    color:white;
+    padding:10px 25px;
+    border-radius:10px;
+    font-weight:bold;
+}
+
+.btn-login{
+    border:none;
+    background:#c4d624;
+    color:white;
+    padding:10px 25px;
+    border-radius:10px;
+    font-weight:bold;
+}
+

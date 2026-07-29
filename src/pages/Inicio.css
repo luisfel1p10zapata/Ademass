@@ -1,0 +1,117 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+  background: #111;
+}
+
+.pagina {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background: #111;
+}
+
+.seccion {
+  position: relative;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  line-height: 0;
+  overflow: hidden;
+}
+
+.seccion img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.ultima-seccion {
+  position: relative;
+}
+
+/* Botones */
+.botones {
+  position: absolute;
+  left: 50%;
+  bottom: 0%;
+  transform: translateX(-50%);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+
+  z-index: 10;
+}
+
+/* Accede al campus: azul */
+.boton-campus {
+  padding: 14px 28px;
+  background-color: transparent;
+  color: #0099c2;
+  border: 2px solid #0099c2;
+  border-radius: 5px;
+
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+/* Regístrate ahora: amarillo */
+.boton-registro {
+  padding: 14px 28px;
+  background-color: transparent;
+  color: #f6a900;
+  border: 2px solid #f6a900;
+  border-radius: 5px;
+
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+/* Hover azul */
+.boton-campus:hover {
+  background-color: #0099c2;
+  color: #111;
+}
+
+/* Hover amarillo */
+.boton-registro:hover {
+  background-color: #f6a900;
+  color: #111;
+}
+
+@media (max-width: 700px) {
+  .seccion img {
+    width: 100%;
+  }
+
+  .botones {
+    bottom: 0%;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .boton-campus,
+  .boton-registro {
+    padding: 10px 18px;
+    font-size: 13px;
+  }
+}

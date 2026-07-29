@@ -8,6 +8,10 @@ import Info from "./pages/Info";
 import Developers from "./pages/Developers";
 import Articulos from "./pages/Articulos";
 
+import "bootstrap/dist/css/bootstrap.min.css";
+import "bootstrap-icons/font/bootstrap-icons.css";
+
+
 function App() {
     return (
         <BrowserRouter>
